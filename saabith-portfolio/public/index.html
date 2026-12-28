@@ -1,48 +1,113 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="dark scroll-smooth">
   <head>
     <meta charset="utf-8" />
-    <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#000000" />
-    <meta name="description" content="Saabith K — Software Developer & DevOps Engineer. Elegant web experiences, reliable infrastructure, and polished UX." />
-    <meta property="og:title" content="Saabith K — Portfolio" />
-    <meta property="og:description" content="Software Developer & DevOps Engineer. View projects, skills, and contact me." />
+    <meta name="theme-color" content="#030712" />
+    <meta name="color-scheme" content="dark" />
+
+    <link rel="icon" type="image/svg+xml" href="%PUBLIC_URL%/favicon.svg" />
+    <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
+    <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" />
+    <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
+
+    <title>Saabith K — System Engineer | Aspiring DevOps &amp; AI Engineer</title>
+    <meta
+      name="description"
+      content="Portfolio of Saabith K — System Engineer based in Kochi, Kerala, India, aspiring DevOps &amp; AI Engineer. Enterprise Windows/Linux systems, Cloud/DevOps automation, Python, and strict RAG GenAI projects. Open to relocate worldwide."
+    />
+    <meta
+      name="keywords"
+      content="Saabith K, System Engineer, DevOps Engineer, AI Engineer, GenAI, RAG, Linux Administrator, Windows Administrator, Python, AWS, Terraform, Docker, Kubernetes, Kochi, Kerala"
+    />
+    <meta name="author" content="Saabith K" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- Open Graph -->
     <meta property="og:type" content="website" />
-    <meta property="og:image" content="%PUBLIC_URL%/logo512.png" />
+    <meta property="og:site_name" content="Saabith K — Portfolio" />
+    <meta property="og:title" content="Saabith K — System Engineer | Aspiring DevOps &amp; AI Engineer" />
+    <meta
+      property="og:description"
+      content="I keep enterprise systems running by day — and build AI and cloud automation by night. Open to relocate worldwide · 30-day notice."
+    />
+    <meta property="og:url" content="https://Saabithq.github.io/skportfolio/" />
+    <meta property="og:image" content="https://Saabithq.github.io/skportfolio/images/12.jpg" />
+
+    <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Saabith K — System Engineer | Aspiring DevOps &amp; AI Engineer" />
+    <meta
+      name="twitter:description"
+      content="I keep enterprise systems running by day — and build AI and cloud automation by night."
+    />
+    <meta name="twitter:image" content="https://Saabithq.github.io/skportfolio/images/12.jpg" />
+
+    <!-- Google Fonts: Space Grotesk, Inter, JetBrains Mono -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-    <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" />
-    <!--
-      manifest.json provides metadata used when your web app is installed on a
-      user's mobile device or desktop. See https://developers.google.com/web/fundamentals/web-app-manifest/
-    -->
-    <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
-    <!--
-      Notice the use of %PUBLIC_URL% in the tags above.
-      It will be replaced with the URL of the `public` folder during the build.
-      Only files inside the `public` folder can be referenced from the HTML.
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
 
-      Unlike "/favicon.ico" or "favicon.ico", "%PUBLIC_URL%/favicon.ico" will
-      work correctly both with client-side routing and a non-root public URL.
-      Learn how to configure a non-root public URL by running `npm run build`.
-    -->
-    <title>Saabith K — Software Developer & DevOps</title>
+    <!-- Structured Data: Person -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Saabith K",
+        "jobTitle": "System Engineer",
+        "description": "System Engineer based in Kochi, Kerala, India, aspiring DevOps and AI Engineer working with Windows/Linux enterprise systems, Python, Cloud/DevOps tooling, and RAG-based GenAI projects.",
+        "url": "https://Saabithq.github.io/skportfolio/",
+        "email": "mailto:saabithrr@gmail.com",
+        "image": "https://Saabithq.github.io/skportfolio/images/12.jpg",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Kochi",
+          "addressRegion": "Kerala",
+          "addressCountry": "IN"
+        },
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Sutherland Global"
+        },
+        "alumniOf": [
+          {
+            "@type": "CollegeOrUniversity",
+            "name": "University of Calicut"
+          },
+          {
+            "@type": "CollegeOrUniversity",
+            "name": "Indira Gandhi National Open University (IGNOU)"
+          }
+        ],
+        "sameAs": [
+          "https://github.com/Saabithq",
+          "https://linkedin.com/in/saabithk"
+        ],
+        "knowsAbout": [
+          "Windows Server Administration",
+          "Linux System Administration",
+          "Active Directory",
+          "Group Policy",
+          "SCCM",
+          "ServiceNow",
+          "Python",
+          "Bash",
+          "AWS",
+          "Terraform",
+          "Docker",
+          "Kubernetes",
+          "CI/CD",
+          "Retrieval-Augmented Generation (RAG)",
+          "Generative AI"
+        ]
+      }
+    </script>
   </head>
-  <body>
+  <body class="bg-[#030712] text-slate-200 antialiased">
     <noscript>You need to enable JavaScript to run this app.</noscript>
     <div id="root"></div>
-    <!--
-      This HTML file is a template.
-      If you open it directly in the browser, you will see an empty page.
-
-      You can add webfonts, meta tags, or analytics to this file.
-      The build step will place the bundled scripts into the <body> tag.
-
-      To begin the development, run `npm start` or `yarn start`.
-      To create a production bundle, use `npm run build` or `yarn build`.
-    -->
   </body>
 </html>
